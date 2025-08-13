@@ -46,7 +46,6 @@ class WindowMonitorApp:
         self.obs_obj_var.set("")
         self.obs_connection_button:tk.Button = None
         self.obs_sources_combobox:ttk.Combobox = None
- 
         self.windows_var = tk.StringVar()
         self.windows_list:list[str]=[]
         self.window_combobox:ttk.Combobox = None
